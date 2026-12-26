@@ -1,16 +1,14 @@
-## Hi there 👋
+Hi! I'm Vu, a student from Vietnam. I enjoy playing games, watching Netflix and working on my passion project in my free time. 
 
-<!--
-**gaulfed/gaulfed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="images/elysia_body.png" width="300" align="right" />
+<br/>
+<img src="images/repo.png" width="500" />
+<br/>
+<br/>
 
-Here are some ideas to get you started:
+## Passion Project
+TheArchPost is the ultimate all-in-one app for students in STEM, offering features like scientific news from diverse sources all around the world, utility science apps like buffer recipes, loggings and data sharing/cross-syncing, and AI co-work. It is currently in development!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Ways to Contact Me
+
+
