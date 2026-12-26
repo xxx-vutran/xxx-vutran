@@ -1,6 +1,7 @@
-<img src="starr nova u-Its_Clownz.jpg" width="300" align="right" />
-<sub>  *Art by u/Its_Clownz on Reddit* </sub>
-Hi! I'm Vu, a student from Vietnam. I enjoy playing games, watching Netflix and working on my passion project in my free time. 
+<img src="starr nova u-Its_Clownz-rounded.png" width="300" align="right" />
+
+Hi! I'm Vu, a student from Vietnam. I enjoy playing games, watching Netflix and working on my passion project in my free time. The awesome art you see on the right is by [Its_Clownz](https://www.reddit.com/r/Brawlstars/comments/1xmitu9/ginger_bread_starr_nova/) on Reddit.
+
 <br/>
 <br/>
 
