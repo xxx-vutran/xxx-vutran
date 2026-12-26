@@ -1,6 +1,6 @@
 <img src="starr nova u-Its_Clownz-rounded.png" width="300" align="right" />
 
-Hi! I'm Vu, a student from Vietnam. I enjoy playing games, watching Netflix and working on my passion project in my free time. 
+Hi! I'm Vu, a student from Vietnam. I enjoy playing games, watching Netflix and working on my passion project in my free time. I mainly use Github to test a few things like code, most of my repositories are private. My main passion project, TheArchPost, is in development!
 ###### The awesome art you see on the right is by [Its_Clownz](https://www.reddit.com/r/Brawlstars/comments/1xmitu9/ginger_bread_starr_nova/) on Reddit.
 
 <br/>
